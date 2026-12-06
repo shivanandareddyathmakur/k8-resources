@@ -10,6 +10,6 @@ spec:
       requests:
         memory: "68Mi" #(68MB)
         cpu: "100m" #10% of cpu
-      limit:
+      limits:
         memory: "100Mi"
         cpu: "150m"
