@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: reources-demo
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    resources:
+      requests:
+        memory: "68Mi" #(68MB)
+        cpu: "100m" #10% of cpu
+      limit:
+        memory: "100Mi"
+        cpu: "150m"
