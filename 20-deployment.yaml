@@ -22,4 +22,4 @@ spec:
     spec:
       containers: 
       - name: nginx
-        image: nginx:latest #nginx:alpine-perl  #deployment can handle the changes in image and automatically creates new pods and delete old pods
+        image: nginx #nginx:alpine-perl  #deployment can handle the changes in image and automatically creates new pods and delete old pods
