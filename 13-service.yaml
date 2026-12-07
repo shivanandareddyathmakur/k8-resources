@@ -10,4 +10,4 @@ spec:
   ports:
   - protocol: tcp
     port: 80 #service port
-    targetport: 80 #containerport
+    targetPort: 80 #containerport
