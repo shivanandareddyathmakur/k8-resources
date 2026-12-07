@@ -8,6 +8,6 @@ spec:
     environment: dev
     component: frontend
   ports:
-  - protocol: tcp
+  - protocol: TCP
     port: 80 #service port
     targetPort: 80 #containerport
