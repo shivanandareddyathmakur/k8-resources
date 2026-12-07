@@ -7,5 +7,5 @@ spec:
   - name: nginx
     image: nginx
     envFrom:
-    - ConfigMapRef:
-        name: pod-config-map
+      - configMapRef:
+          name: pod-config-map
