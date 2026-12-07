@@ -22,4 +22,4 @@ spec:
     spec:
       containers: 
       - name: nginx
-        image: nginx #nginx:alpine-perl
+        image: nginx #nginx:alpine-perl replica set can't create new replicas automatically when new images version is updated
