@@ -20,6 +20,6 @@ spec:
         purpose: replicaset-demo
         project: roboshop
   spec:
-  containers: 
-  - name: nginx
-    image: nginx
+    containers: 
+    - name: nginx
+      image: nginx
