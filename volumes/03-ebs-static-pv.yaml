@@ -41,3 +41,5 @@ spec:
   - name: nginx-html
     persistentVolumeClaim:
       claimName: ebs-claim-static
+  nodeSelector:
+    topology.kubernetes.io/zone: us-east-1a
