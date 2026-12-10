@@ -16,7 +16,8 @@ spec:
     - mountPath: /mnt/nginx-log
       name: nginx-logs
       readOnly: true
+    command: ["sleep", ["10000"]]
   volumes:
   - name: nginx-logs
     emptyDir:
-      sizeLimit: 100Mi 
+      sizeLimit: 100Mi
