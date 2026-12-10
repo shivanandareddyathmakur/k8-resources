@@ -5,6 +5,6 @@ metadata:
 provisioner: efs.csi.aws.com
 parameters:
   provisioningMode: efs-ap
-  fileSystemId: fs-095391b54d2e887eb
+  fileSystemId: fs-091556aa0c48a68da
   directoryPerms: "700"
   basePath: "/roboshop" # optional
