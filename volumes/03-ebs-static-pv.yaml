@@ -1,3 +1,4 @@
+#creaking PV in k8 is admin job
 apiVersion: v1
 kind: PersistentVolume
 metadata:
