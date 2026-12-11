@@ -4,7 +4,7 @@ metadata:
   name: nginx
   #nginx-headless labels
   labels:
-    purpose: headles-svc-demo
+    purpose: headles-demo
     project: roboshop
 spec: 
   replicas: 10
