@@ -2,22 +2,22 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: nginx
-  #replicaset labels
+  #nginx-headless labels
   labels:
-    purpose: replicaset-demo
+    purpose: headles-svc-demo
     project: roboshop
 spec: 
   replicas: 10
   #these labels are used to select pods
   selector:
     matchLabels:
-      purpose: replicaset-demo
+      purpose: headles-svc-demo
       project: roboshop
   #pod definition
   template:
     metadata:
       labels: 
-        purpose: replicaset-demo
+        purpose: headles-svc-demo
         project: roboshop
     spec:
       containers: 
@@ -29,8 +29,9 @@ kind: Service
 metadata:
   name: nginx
 spec:  
+  type: LoadBalancer
   selector:
-    purpose: replicaset-demo
+    purpose: headles-svc-demo
     project: roboshop
   ports:
   - protocol: TCP
@@ -40,11 +41,11 @@ spec:
 apiVersion: v1
 kind: Service
 metadata:
-  name: nginx-headless
+  name: nginx-headles
 spec:  
   clusterIP: None
   selector:
-    purpose: replicaset-demo
+    purpose: headles-svc-demo
     project: roboshop
   ports:
   - protocol: TCP
