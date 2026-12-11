@@ -29,3 +29,6 @@ spec:
       claimName: ebs-claim-dynamic
   # nodeSelector:
   #   topology.kubernetes.io/zone: us-east-1a
+
+#ebs driver install
+#kubectl apply -k "github.com/kubernetes-sigs/aws-ebs-csi-driver/deploy/kubernetes/overlays/stable/?ref=release-1.53"
