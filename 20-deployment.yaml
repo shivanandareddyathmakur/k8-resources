@@ -36,3 +36,17 @@ spec:
   - protocol: TCP
     port: 80 #service port
     targetPort: 80 #containerport
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-headless
+spec:  
+  clusterIP: None
+  selector:
+    purpose: replicaset-demo
+    project: roboshop
+  ports:
+  - protocol: TCP
+    port: 80 #service port
+    targetPort: 80 #containerport
